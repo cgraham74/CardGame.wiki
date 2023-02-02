@@ -20,7 +20,7 @@ My initial version:
 
 ***
 
-Creating cards to replace the numerical representation.
+### Creating cards to replace the numerical representation.
 
 I found a few free-to-use images in Canva.
 
