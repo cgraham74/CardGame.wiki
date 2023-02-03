@@ -57,4 +57,9 @@ The renderGame() function is then used to display that card on the screen for th
 
 ![image](https://user-images.githubusercontent.com/18030411/216711596-95669183-2955-4c64-8dfd-a5a156424cb2.png)
 
+### Start Game again for another round
+
+It clears the score and clears the table of cards for a fresh round.
+
+![image](https://user-images.githubusercontent.com/18030411/216711972-96bbd5c4-eebd-4c29-9c58-25534b294caa.png)
 
