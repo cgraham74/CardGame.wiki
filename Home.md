@@ -30,3 +30,31 @@ Created cards using Figma.
 
 ![image](https://user-images.githubusercontent.com/18030411/216415756-bcca9950-0a06-44a6-bb73-9bbcac580fd8.png)
 
+
+***
+### Refactored the getRandomCard() function.
+
+ This function now returns both a random number like before and then uses that number to create a card name based
+on the value of that number. 
+
+Then I put that generated image name into the variable cardImage.
+
+The renderGame() function is then used to display that card on the screen for the user.
+
+![image](https://user-images.githubusercontent.com/18030411/216709373-53a6ab3b-a6bf-47f7-8e7f-f4cd101c9b88.png)
+
+
+***
+### Game Play
+
+![image](https://user-images.githubusercontent.com/18030411/216711268-b982599e-0b0d-402e-ad78-fc45cd7ec77d.png)
+
+
+### Clicking Start Game
+![image](https://user-images.githubusercontent.com/18030411/216711381-bc582e1c-8997-4c9e-9729-42a6e37e25bf.png)
+
+### Click New Card
+
+![image](https://user-images.githubusercontent.com/18030411/216711596-95669183-2955-4c64-8dfd-a5a156424cb2.png)
+
+
