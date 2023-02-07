@@ -9,6 +9,7 @@ The purpose of the original project is to learn the foundations of JavaScript.
 My purpose with this project is to practice, build muscle memory, and have some fun along the way by creating and implementing new features.
 
 ## Original Project:
+It just shows numbers and a sum.
 The completed course project:
 
 ![image](https://user-images.githubusercontent.com/18030411/216393859-f10abfd3-b7f7-41a0-a9ea-c50c3f62b0fc.png)
@@ -57,7 +58,7 @@ The renderGame() function is then used to display that card on the screen for th
 
 ![image](https://user-images.githubusercontent.com/18030411/216711596-95669183-2955-4c64-8dfd-a5a156424cb2.png)
 
-### Start Game again for another round
+### Start the Game again for another round
 
 It clears the score and clears the table of cards for a fresh round.
 
