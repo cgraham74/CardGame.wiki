@@ -64,3 +64,4 @@ It clears the score and clears the table of cards for a fresh round.
 
 ![image](https://user-images.githubusercontent.com/18030411/216711972-96bbd5c4-eebd-4c29-9c58-25534b294caa.png)
 
+![image](https://user-images.githubusercontent.com/18030411/217292249-5a76a8c7-9990-4923-bff3-d3fc5679bdc2.png)
