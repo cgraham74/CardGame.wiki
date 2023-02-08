@@ -74,3 +74,16 @@ I wanted the cards to look more organic and natural rather than the fixed perfec
 
 ![image](https://user-images.githubusercontent.com/18030411/217427370-c42b90a2-130c-47da-a14f-abd44801d7ba.png)
 
+### Added dealer and player ability to hold
+
+I added the Dealer. The dealer is dealt a card, then the player is dealt cards until the player wins, busts, or holds.
+
+If the player holds, then clicking the new card button gives dealer cards instead of the player. 
+
+I added the player-hold ability and button. 
+
+Next goal: 
+* Have the dealer deal cards upon player hold and not tied to the new card button.
+* add a score for the dealer
+
+![image](https://user-images.githubusercontent.com/18030411/217557136-e8695aa4-deca-494d-bb12-16c89f1780b2.png)
