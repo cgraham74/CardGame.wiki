@@ -1,12 +1,15 @@
 # Blackjack card game
 
+Demo the game!
+https://christina-graham.com/projects/blackjack/
+
 Tech used: JavaScript, CSS, HTML
 
 Beginner project from the Frontend developer career path course on Scrimba.
 
 The purpose of the original project is to learn the foundations of JavaScript. 
 
-My purpose with this project is to practice, build muscle memory, and have some fun along the way by creating and implementing new features.
+My purpose with this project is to practice, build muscle memory, and have fun by creating and implementing new features.
 
 ## Original Project:
 It just shows numbers and a sum.
@@ -95,5 +98,11 @@ The dealer now automatically deals additional cards to itself if the player hold
 I suspect the dealer is not being completely honest about their win.
 
 ![image](https://user-images.githubusercontent.com/18030411/217614482-4cb65409-d651-4d75-8ff5-e834d9d42dfb.png)
+
+### Dealer rehabilitated and the game finished
+
+All goals have been completed and features implemented.
+
+![image](https://user-images.githubusercontent.com/18030411/217654827-10926a6f-ffd6-4621-9520-9c1789f3dce1.png)
 
 
