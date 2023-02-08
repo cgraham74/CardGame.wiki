@@ -67,3 +67,10 @@ It clears the score and clears the table of cards for a fresh round.
 ### Added decorative border
 
 ![image](https://user-images.githubusercontent.com/18030411/217292249-5a76a8c7-9990-4923-bff3-d3fc5679bdc2.png)
+
+### Refactored card display
+
+I wanted the cards to look more organic and natural rather than the fixed perfect position.
+
+![image](https://user-images.githubusercontent.com/18030411/217427370-c42b90a2-130c-47da-a14f-abd44801d7ba.png)
+
