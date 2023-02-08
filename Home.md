@@ -87,3 +87,13 @@ Next goal:
 * add a score for the dealer
 
 ![image](https://user-images.githubusercontent.com/18030411/217557136-e8695aa4-deca-494d-bb12-16c89f1780b2.png)
+
+### Dealer automatically deals cards
+
+The dealer now automatically deals additional cards to itself if the player holds.
+
+I suspect the dealer is not being completely honest about their win.
+
+![image](https://user-images.githubusercontent.com/18030411/217614482-4cb65409-d651-4d75-8ff5-e834d9d42dfb.png)
+
+
